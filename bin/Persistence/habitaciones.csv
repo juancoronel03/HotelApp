@@ -1,0 +1,6 @@
+numero,tipo,precio,disponible
+101,Simple,100,true
+102,Doble,200,true
+201,Suite,350,true
+301,Simple,90,true
+302,Doble,210,true
